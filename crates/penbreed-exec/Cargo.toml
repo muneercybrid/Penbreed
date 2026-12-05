@@ -1,0 +1,12 @@
+[package]
+name              = "penbreed-exec"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+
+[dependencies]
+tokio.workspace      = true
+tokio-util.workspace = true
+tracing.workspace    = true
+serde.workspace      = true

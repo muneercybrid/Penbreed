@@ -1,0 +1,11 @@
+/target
+**/target
+node_modules/
+dist/
+.env
+.env.*
+*.credentials
+.DS_Store
+.vscode/
+.idea/
+*.swp
