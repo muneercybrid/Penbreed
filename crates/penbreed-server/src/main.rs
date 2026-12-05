@@ -13,6 +13,7 @@ use tower_http::services::{ServeDir, ServeFile};
 use uuid::Uuid;
 
 mod network;
+mod websec;
 mod tools;
 
 #[derive(Clone)]
@@ -216,6 +217,8 @@ async fn main() {
         .route("/api/tools/{id}/install", post(tools::install_tool))
         .route("/api/network/scan", post(network::run_network_scan))
         .route("/api/assets", get(network::list_assets))
+        .route("/api/web/scan", post(websec::run_nuclei_scan))
+        .route("/api/findings", get(websec::list_findings))
         .fallback_service(ServeDir::new(&dist_path).fallback(ServeFile::new(dist_path.join("index.html"))))
         .layer(tower_http::cors::CorsLayer::permissive())
         .with_state(state);

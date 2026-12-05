@@ -7,6 +7,7 @@ import Settings from './pages/Settings';
 import Recon from './pages/Recon';
 import ToolCentre from './pages/ToolCentre';
 import NetworkScan from './pages/Network';
+import WebSecurity from './pages/WebSecurity';
 
 export default function App() {
   return (
@@ -24,7 +25,7 @@ export default function App() {
 
               <Route path="/projects" element={<Placeholder title="Projects & Engagements" />} />
               <Route path="/vulnerability" element={<Placeholder title="Vulnerability Assessment" />} />
-              <Route path="/web" element={<Placeholder title="Web Security" />} />
+              <Route path="/web" element={<WebSecurity />} />
               <Route path="/wireless" element={<Placeholder title="Wireless Security" />} />
               <Route path="/password" element={<Placeholder title="Password Auditing" />} />
               <Route path="/exploitation" element={<Placeholder title="Exploitation & Validation" />} />
